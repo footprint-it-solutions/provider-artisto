@@ -16,6 +16,6 @@ limitations under the License.
 
 // Package v1alpha1 contains the core resources of the Artisto provider.
 // +kubebuilder:object:generate=true
-// +groupName=artisto.crossplane.io
+// +groupName=artisto.footprintit.net
 // +versionName=v1alpha1
 package v1alpha1

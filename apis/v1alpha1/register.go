@@ -9,7 +9,7 @@ import (
 
 // Package type metadata.
 const (
-	Group   = "artisto.crossplane.io"
+	Group   = "artisto.footprintit.net"
 	Version = "v1alpha1"
 )
 
